@@ -270,6 +270,67 @@ document.getElementById("contact-form")?.addEventListener("submit", async (event
   }
 });
 
+// "Who we are" intro slideshow (Who we are / What we do / Why we do it)
+const introSlideshow = document.querySelector('[data-intro-slideshow]');
+if (introSlideshow) {
+  const track = introSlideshow.querySelector('.intro-slides__track');
+  const slides = [...introSlideshow.querySelectorAll('.intro-slide')];
+  const dots = [...introSlideshow.querySelectorAll('.intro-dot')];
+  const arrows = [...introSlideshow.querySelectorAll('.intro-arrow')];
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let introIndex = 0;
+  let introTimer = null;
+
+  function showIntroSlide(next) {
+    introIndex = (next + slides.length) % slides.length;
+    track.style.transform = `translateX(-${introIndex * 100}%)`;
+    slides.forEach((slide, i) => slide.classList.toggle('is-active', i === introIndex));
+    dots.forEach((dot, i) => {
+      dot.classList.toggle('is-active', i === introIndex);
+      dot.setAttribute('aria-selected', String(i === introIndex));
+    });
+  }
+
+  function stopIntroAutoplay() {
+    if (introTimer) {
+      clearInterval(introTimer);
+      introTimer = null;
+    }
+  }
+
+  function startIntroAutoplay() {
+    if (reduceMotion || introTimer) return;
+    introTimer = setInterval(() => showIntroSlide(introIndex + 1), 2000);
+  }
+
+  arrows.forEach(arrow => {
+    arrow.addEventListener('click', () => {
+      showIntroSlide(introIndex + Number(arrow.dataset.introDir));
+      stopIntroAutoplay();
+      startIntroAutoplay();
+    });
+  });
+
+  dots.forEach(dot => {
+    dot.addEventListener('click', () => {
+      showIntroSlide(Number(dot.dataset.introIndex));
+      stopIntroAutoplay();
+      startIntroAutoplay();
+    });
+  });
+
+  introSlideshow.addEventListener('mouseenter', stopIntroAutoplay);
+  introSlideshow.addEventListener('mouseleave', startIntroAutoplay);
+  introSlideshow.addEventListener('focusin', stopIntroAutoplay);
+  introSlideshow.addEventListener('focusout', startIntroAutoplay);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stopIntroAutoplay();
+    else startIntroAutoplay();
+  });
+
+  startIntroAutoplay();
+}
+
 // Archive media filter (All / Photos / Videos)
 const archiveFilterBtns = document.querySelectorAll('[data-archive-filter]');
 if (archiveFilterBtns.length) {

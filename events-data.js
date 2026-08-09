@@ -214,6 +214,26 @@
           "The <strong>July BL Meetup 2026 – BL Workshop Edition</strong> showcased how BLxKpopCrew continues to evolve by combining creativity, community engagement, and meaningful fan experiences. Through workshops, storytelling, interactive games, and a heartfelt connection with <strong>Cooheart</strong>, the event celebrated not just a shared love for BL but the creativity and friendships that continue to bring the community together."
         ],
         files: ["IMG_5355.jpg", "IMG_5360.jpg", "IMG_5367.JPG.jpeg", "IMG_5376.jpg", "IMG_5389.jpg", "IMG_5405.jpg", "IMG_5412.jpg", "IMG_5423.jpg", "IMG_5490.JPG.jpeg"]
+      },
+      {
+        slug: "june-2026-mumbai-pride-edition",
+        folder: "June Community Meetup 2026 – Mumbai Pride Edition",
+        title: "June Community Meetup 2026 – Mumbai Pride Edition",
+        dateLabel: "June 2026",
+        sortKey: "2026-06-21",
+        city: "Mumbai",
+        status: "past",
+        tagline: "Pride Month, couple yoga, the first-ever BL March.",
+        description: [
+          "The <strong>June Community Meetup 2026 – Mumbai Pride Edition</strong> marked a historic milestone for <strong>BLxKpopCrew</strong> as the community celebrated <strong>Pride Month</strong> with one of its most meaningful events to date. For the first time in the community's journey, Pride Month celebrations extended beyond a single city, with <strong>simultaneous meetups in Mumbai and Delhi</strong>, allowing even more fans to be part of the experience.",
+          "The Mumbai gathering focused on celebrating love in all its forms through meaningful discussions, interactive activities, and shared experiences. The featured BL discussions centred around <strong>Ticket to Heaven</strong> and <strong>Love Upon a Time</strong>, where attendees explored the themes, characters, emotional moments, and storytelling while exchanging recommendations and perspectives with fellow fans.",
+          "As the meetup coincided with <strong>International Yoga Day</strong>, the community introduced a fun BL-inspired twist by organizing <strong>couple yoga challenges</strong>. Participants teamed up to recreate yoga poses, resulting in plenty of laughter, teamwork, and unforgettable moments. The activity quickly became one of the highlights of the day, encouraging attendees to step out of their comfort zones while working together.",
+          "The event also featured a variety of BL-themed games and interactive activities that brought everyone together through friendly competition and teamwork. Another landmark moment came with the launch of the community's <strong>first-ever BL March</strong>. More than just an activity, it symbolized visibility, inclusivity, and pride, giving members an opportunity to celebrate the values of acceptance and representation that have always been at the heart of BLxKpopCrew.",
+          "While Mumbai celebrated with screenings, discussions, and large-scale activities, the community also proudly hosted its <strong>first Delhi Pride Meetup</strong>, allowing members in another city to experience the same welcoming and inclusive spirit that defines BLxKpopCrew.",
+          "As always, the meetup concluded with the community's cherished tradition of signing messages on the back of the event poster, preserving another chapter in the growing story of BLxKpopCrew.",
+          "The <strong>June Community Meetup 2026 – Mumbai Pride Edition</strong> was more than an event—it was a celebration of diversity, representation, and the friendships that continue to bring the community together. It marked an important step in BLxKpopCrew's journey and demonstrated how the community continues to grow while staying true to its values of inclusivity, creativity, and connection."
+        ],
+        files: ["IMG_4329.jpg", "IMG_4347.jpg", "IMG_4359.jpg", "IMG_4367.JPG.jpeg", "IMG_4393.jpg", "IMG_4441.JPG.jpeg", "IMG_4467.jpg"]
       }
     ],
 
