@@ -56,6 +56,7 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
+  overflow-x: hidden;
   background:
     radial-gradient(circle at 12% 8%, rgba(101, 214, 236, 0.34), transparent 26rem),
     radial-gradient(circle at 88% 12%, rgba(255, 109, 169, 0.36), transparent 24rem),
@@ -462,8 +463,25 @@ a.feature-card:focus-visible .card-cta {
 .event-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: 1.15fr 0.92fr 0.92fr;
+  grid-template-columns: repeat(2, 1fr);
 }
+
+.intro-grid { display: grid; gap: 1rem; grid-template-columns: repeat(3, 1fr); }
+.intro-grid img { aspect-ratio: 1 / 1; border: 1px solid var(--line); border-radius: var(--radius); object-fit: cover; width: 100%; }
+@media (max-width: 900px) { .intro-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .intro-grid { grid-template-columns: 1fr; } }
+
+.events-hub-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(2, 1fr); }
+.events-hub-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); display: flex; flex-direction: column; justify-content: space-between; min-height: 180px; overflow: hidden; padding: 1.6rem; position: relative; transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease; }
+.events-hub-card:hover { border-color: color-mix(in srgb, var(--brand) 55%, var(--line)); box-shadow: 0 16px 40px rgba(0,0,0,0.16); transform: translateY(-2px); }
+.events-hub-card__accent { background: var(--brand); height: 4px; inset: 0 0 auto 0; position: absolute; }
+.events-hub-card--kpop .events-hub-card__accent { background: var(--sage); }
+.events-hub-card--popups .events-hub-card__accent { background: var(--gold); }
+.events-hub-card__label { color: var(--brand-strong); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+.events-hub-card h2 { font-size: 1.35rem; margin: 0.35rem 0 0.5rem; }
+.events-hub-card p { color: var(--muted); margin: 0; }
+.events-hub-card__arrow { align-self: flex-end; color: var(--brand); font-size: 1.3rem; margin-top: 1rem; }
+@media (max-width: 720px) { .events-hub-grid { grid-template-columns: 1fr; } }
 
 .values-layout {
   align-items: start;
@@ -1279,6 +1297,10 @@ textarea { min-height: 136px; resize: vertical; }
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.event-photos-grid .photo { opacity: 0; transform: translateY(18px); transition: opacity 550ms ease, transform 550ms ease; }
+.event-photos-grid .photo.is-visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) { .event-photos-grid .photo { opacity: 1; transform: none; transition: none; } }
+
 .event-photos-grid .photo:first-child { grid-column: span 2; grid-row: span 2; }
 
 .event-rsvp-band {
@@ -1343,7 +1365,8 @@ textarea { min-height: 136px; resize: vertical; }
 .wp-row-arrows { display: flex; gap: 0.4rem; }
 .wp-arrow { align-items: center; background: var(--surface-strong); border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); cursor: pointer; display: inline-flex; height: 34px; justify-content: center; transition: border-color 140ms ease, color 140ms ease; width: 34px; }
 .wp-arrow:hover { border-color: var(--brand); color: var(--brand); }
-.wp-scroll { display: flex; gap: 0.85rem; overflow-x: auto; padding-bottom: 0.5rem; scroll-snap-type: x mandatory; scrollbar-width: none; }
+#wp-rows, #wp-rows > div { min-width: 0; }
+.wp-scroll { display: flex; gap: 0.85rem; max-width: 100%; min-width: 0; overflow-x: auto; padding-bottom: 0.5rem; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .wp-scroll::-webkit-scrollbar { display: none; }
 .wp-scroll > [role="listitem"] { flex: 0 0 255px; scroll-snap-align: start; }
 
@@ -1373,6 +1396,7 @@ textarea { min-height: 136px; resize: vertical; }
 .wp-card-meta { color: var(--muted); font-size: 0.8rem; margin: 0 0 0.35rem; }
 .wp-card-cta { color: var(--sage); font-size: 0.8rem; font-weight: 800; }
 .wp-empty { color: var(--muted); padding: 1rem 0 3rem; }
+.wp-notice { background: color-mix(in srgb, var(--brand) 10%, var(--surface-strong)); border: 1px solid color-mix(in srgb, var(--brand) 30%, var(--line)); border-radius: var(--radius); color: var(--brand-strong); font-size: 0.88rem; font-weight: 650; margin: 0 0 1.25rem; padding: 0.7rem 1rem; }
 
 @media (max-width: 900px) { .wp-hero { min-height: 44vh; } }
 @media (max-width: 760px) {

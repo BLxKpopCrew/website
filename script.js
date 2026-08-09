@@ -72,16 +72,20 @@ const searchInput = document.getElementById("search-input");
 const searchResults = document.getElementById("search-results");
 
 const SEARCH_INDEX = [
-  { label: "Events", title: "BL Watch Parties", desc: "Curated BL screenings grouped by month.", href: "watch-parties.html" },
-  { label: "Events", title: "BL Watch Party â€” May 2026", desc: "Fan meetup recap with photos from May 2026.", href: "event-watch-party-may-2026.html" },
+  { label: "Events", title: "BL Community Meetups", desc: "Curated BL meetups grouped by month.", href: "watch-parties.html" },
   { label: "Events", title: "K-pop Crossover Nights", desc: "Playlist nights, comeback celebrations, and fan game sessions.", href: "kpop-crossover-nights.html" },
+  { label: "Events", title: "Collaborations", desc: "Joint events with partner brands, embassies, and fellow crews.", href: "collaborations.html" },
   { label: "Events", title: "Pop-ups & Partnerships", desc: "Partner-led fan experiences with cafes, creators, and fan tables.", href: "popups-partnerships.html" },
   { label: "BL Talk Zone", title: "Thai BL Reviews", desc: "Drama recaps, ratings, and episode guides for Thai BL.", href: "talk-zone.html" },
   { label: "BL Talk Zone", title: "Japanese BL Reviews", desc: "Films, live-action dramas, anime, and manga adaptations.", href: "talk-zone.html" },
   { label: "BL Talk Zone", title: "Korean BL Reviews", desc: "Short series, web dramas, and idol-led stories.", href: "talk-zone.html" },
   { label: "BL Talk Zone", title: "Shine", desc: "Thai BL. Rating: 9.3. Drama, choices, and life on the far side of the moon.", href: "talk-zone.html" },
   { label: "BL Talk Zone", title: "Zomvivor", desc: "Thai BL. Rating: 7.1. Zombie survival and plot critique.", href: "talk-zone.html" },
-  { label: "BL Talk Zone", title: "Romance Scammer", desc: "Thai BL. Episode 7 review notes.", href: "talk-zone.html" },
+  { label: "BL Talk Zone", title: "Romance Scammer", desc: "Thai BL. Rating: 9.0. Trust, second chances, and a standout GMMTV script.", href: "talk-zone.html" },
+  { label: "BL Talk Zone", title: "Duang with You", desc: "Thai BL. Rating: 8.5. Friendship, chemistry, and a warm character arc.", href: "talk-zone.html" },
+  { label: "BL Talk Zone", title: "Me and Thee", desc: "Thai BL. Rating: 8.7. Mafia romance about loving someone for who they are.", href: "talk-zone.html" },
+  { label: "BL Talk Zone", title: "A Man Who Defies the World of BL", desc: "Japanese BL. Rating: 9.3. A parody of every BL trope, done beautifully.", href: "talk-zone.html" },
+  { label: "BL Talk Zone", title: "Prosecutor Proposal", desc: "Korean BL. Rating: 9.1. Love, money, and revenge with strong production value.", href: "talk-zone.html" },
   { label: "BL Talk Zone", title: "Khemjira", desc: "Thai BL. Rating: 8.9. Horror, fate, and strong production value.", href: "talk-zone.html" },
   { label: "BL Talk Zone", title: "Goddess Blesses You From Death", desc: "Thai BL. Rating: 9.0. Horror, lore, and chemistry.", href: "talk-zone.html" },
   { label: "BL Talk Zone", title: "School Trip Joined a Group I Am Not Close To", desc: "Japanese BL. Rating: 8.9. Nostalgic school drama.", href: "talk-zone.html" },
@@ -94,7 +98,7 @@ const SEARCH_INDEX = [
   { label: "Merch", title: "Merch Store", desc: "Official merch drops, event keepsakes, and fan table updates.", href: "merch-store.html" },
   { label: "Announcements", title: "Announcements", desc: "Event alerts, RSVP windows, and community updates.", href: "announcements.html" },
   { label: "Contact", title: "Contact Us", desc: "Reach BLxKpopCrew for events, collabs, or fan inquiries.", href: "index.html#contact" },
-  { label: "RSVP", title: "RSVP for Events", desc: "Register your interest for upcoming BL watch parties and K-pop nights.", href: "watch-parties.html" },
+  { label: "RSVP", title: "RSVP for Events", desc: "Register your interest for upcoming BL Community Meetups and K-pop nights.", href: "watch-parties.html" },
 ];
 
 function openSearch() {
